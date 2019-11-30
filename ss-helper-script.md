@@ -1,3 +1,46 @@
+Command line may not work appropriately with provided number of arguments.
+
+Our past parsing method,
+
+    function ss() {
+      if ($args.Count -lt 1) {
+        return "Please provide correct commandline"
+      }
+      elseif ($args.Count -eq 1) {
+        & "$Env:PS_SC_DIR\ss.ps1" $args
+      }
+      else {
+        $cmd = $args[0]
+        echo "cmd: `"$cmd`""
+        $cargs = [string]$args
+        # echo "cargs: `"$cargs`""
+        $cargs = $cargs.Substring($cmd.Length-1)
+        # remove remaining spaces
+        $cargs = $cargs.TrimStart()
+        echo "cargs: `"$cargs`""
+        # try 1
+        # & "$Env:PS_SC_DIR\ss.ps1" $args[0] $cargs
+        # try 2
+        # & "$Env:PS_SC_DIR\ss.ps1" (, $args)
+        # try 3:  experminent start-job
+        # Start-Job -filepath ss.ps1 -arg (,$args)
+        # try 4 invoke
+        # Invoke-Command -FilePath $sspath -ArgumentList (,$args)
+        # try 5 invoke
+        # Invoke-Command -ArgumentList (,$args) -ScriptBlock { ss }
+        # Write-Host "now args: $args"
+        # Write-Host "now args: $saArgs"
+        #$args.Remove(1)
+        #Write-Host "now args: $args"
+        & "$Env:PS_SC_DIR\ss.ps1" $saArgs
+      }
+      return ""
+    }
+
+Then we changed to a better and simplier technique mentioned in [pwsh Command Cache](https://blog.saosx.com/posts/pwsh) 
+ - Misc section.
+
+## ss Help
 Currently we focus more on tech info regarding the shell.
 
     SAOS Enterprise users only. Privileged and no 2fac.
