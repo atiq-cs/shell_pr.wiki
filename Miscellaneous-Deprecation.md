@@ -1,3 +1,5 @@
+_Valuable trips and tricks should be moved to blog post._
+
 **Bypass Execution Policy**
 
 It might be useful to bypass
@@ -44,3 +46,5 @@ Finally based on `$SC_DIR` we define our frequently used var: `$Env:PS_SC_DIR`,
 
     $Env:PS_SC_DIR = $PS_SC_DRIVE + '\' + $SC_DIR
 
+## Deprecation in Init Script
+Most of the old methods have been deprecated. Re-examine and post the ones necessary.
