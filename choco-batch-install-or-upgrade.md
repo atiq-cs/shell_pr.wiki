@@ -29,11 +29,8 @@ cmds in batch,
 # --verbose,  --force etc.
 
 # Install
-# no install agr worked :(
-choco install pwsh --confirm
 # dotnetcore-sdk: tried and failed /D, /DIR, /TargetDir
-# choco install dotnetcore-sdk --confirm
-# using binary zip from here https://dotnet.microsoft.com/download/dotnet-core/3.1 instead
+# check non-choco custom install
 
 # Most Frequent List
 choco install vscode --params "/NoDesktopIcon /NoQuicklaunchIcon /DontAddToPath /NoContextMenuFiles /NoContextMenuFolders" --install-args "'/DIR=D:\PFiles_x64\choco\VSCode'" --confirm
