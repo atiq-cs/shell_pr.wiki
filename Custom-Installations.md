@@ -10,7 +10,7 @@ Start-Process powershell -ArgumentList '-NoExit', '-NoLogo', '.\Init-App admin' 
 - Then, we deploy/upgrade,
 ```powershell
 Invoke-WebRequest https://raw.githubusercontent.com/PowerShell/PowerShell/master/tools/install-powershell.ps1 -OutFile install-powershell.ps1
-install-powershell -Destination D:\PFiles_x64\choco\pwsh
+.\install-powershell -Destination D:\PFiles_x64\choco\pwsh
 Remove-Item install-powershell.ps1
 ```
 
@@ -19,6 +19,8 @@ Remove-Item install-powershell.ps1
     .\install-powershell -UseMSI -Destination D:\PFiles_x64\choco\pwsh
 
 throws error: `Parameter set cannot be resolved using the specified named parameters`
+
+If we have we can definitely add those package params under `$MSIArguments` so that custom path gets added.
 
 **refs**
 - Installing the MSI package, [MS Docs](https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell-core-on-windows?view=powershell-7.1#installing-the-msi-package)
