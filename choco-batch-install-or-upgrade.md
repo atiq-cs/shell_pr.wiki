@@ -34,12 +34,14 @@ cmds in batch,
 
 # Most Frequent List
 # switched from vscode
-choco upgrade vscode-insiders --params "/NoDesktopIcon /NoQuicklaunchIcon /DontAddToPath `
-/NoContextMenuFiles /NoContextMenuFolders" --install-args "'/DIR=D:\PFiles_x64\choco\VSCode'" `
+choco upgrade vscode-insiders --params "/NoDesktopIcon /NoQuicklaunchIcon /DontAddToPath`
+ /NoContextMenuFiles /NoContextMenuFolders" --install-args "'/DIR=D:\PFiles_x64\choco\VSCode'"`
 --confirm
 AppPathReg Update Code "$PFilesX64Dir\VSCode\Code - Insiders.exe"
 
-choco upgrade git --params="'/NoAutoCrlf /WindowsTerminal /NoShellIntegration /NoGuiHereIntegration /SChannel'" --installarguments "'/DIR=D:\PFiles_x64\choco\git'" --confirm
+choco upgrade git.install --params="'/NoAutoCrlf /WindowsTerminal /NoShellIntegration`
+ /NoGuiHereIntegration /SChannel /NoCredentialManager'" --installarguments`
+ "'/DIR=D:\PFiles_x64\choco\git'" --confirm
 
 choco upgrade keepass --install-args "'/DIR=D:\PFiles_x64\choco\keepass'" --confirm
 choco upgrade mediainfo-cli --install-args "'/D=D:\PFiles_x86\choco\MediaInfo'" --confirm
