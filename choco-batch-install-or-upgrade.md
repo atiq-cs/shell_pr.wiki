@@ -79,8 +79,13 @@ choco install mysql --install-args "'INSTALLDIR=D:\PFiles_x64\choco\MySQL' DATAD
 choco install putty.install --install-args "'INSTALLDIR=D:\PFiles_x64\choco\Putty'" --confirm
 choco install pidgin  --install-args "'/D=D:\PFiles_x86\choco\pidgin'" --confirm
 
+# says it failed but it actually worked
 # caution!! data loss!!
-# choco upgrade notepadplusplus --install-args "'/D=D:\PFiles_x64\choco\npp'" --confirm
+# choco upgrade notepadplusplus --install-args "'/D=D:\PFiles_x64\choco\npp'" --confirm --force
+  notepadplusplus.install has been installed.
+  WARNING: Can't find notepadplusplus.install install location
+   The install of notepadplusplus.install was successful.
+    Software installed as 'exe', install location is likely default.
 ```
 
 ### Uninstall
