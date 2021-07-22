@@ -43,6 +43,9 @@ choco upgrade git.install --params="'/NoAutoCrlf /WindowsTerminal /NoShellIntegr
  /NoGuiHereIntegration /SChannel /NoCredentialManager'" --installarguments`
  "'/DIR=D:\PFiles_x64\choco\git'" --confirm
 
+# golang
+choco install --install-arguments="INSTALLDIR=D:\PFiles_x64\choco\go" golang
+
 choco upgrade keepass --install-args "'/DIR=D:\PFiles_x64\choco\keepass'" --confirm
 choco upgrade mediainfo-cli --install-args "'/D=D:\PFiles_x86\choco\MediaInfo'" --confirm
 choco upgrade mediainfo --install-args "'/D=D:\PFiles_x86\choco\MediaInfo'" --confirm
