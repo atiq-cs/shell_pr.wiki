@@ -122,7 +122,7 @@ function CustomizeConsoleUI([bool] $IsWorkPlace = $false) {
   # Write-Host "debug width $screen_width height $screen_height"
   # Write-Host "debug width $console_width height $console_height"
   $WSTitle = $(if ($psConsoleType -eq 'ML' ) { "Machine Learning Workstation" } else { $(if ($IsWorkPlace) { "FB Workstation" } else { "Matrix Workstation" }) })
-  (Get-Host).UI.RawUI.WindowTitle = $(if ($PHOST_TYPE -Eq 'office' ) { "Office Workstation" } else { "Matrix Workstation" })
+  (Get-Host).UI.RawUI.WindowTitle = $WSTitle
 
   # Sometimes, Window Size and buffer size conflict because window size cannot be bigger than buffer size, swapping the statements help
   # Seems like it also requires fixing the console.lnk shortcut in the system
