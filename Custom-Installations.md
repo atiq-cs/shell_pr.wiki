@@ -1,11 +1,11 @@
-mostly non-choco
+_Non chocolatey based installations are discussed here._
 
-**pwsh**
-instruction to deploy `powershell-core`
+## Powershell
+instruction to deploy `powershell`
 - First, invoke legacy powershell since we are updating the core version
 
 ```powershell
-Start-Process powershell -ArgumentList '-NoExit', '-NoLogo', '.\Init-App admin' -Verb Runas -ErrorAction 'stop'
+Start-Process powershell -ArgumentList '-NoExit', '-NoLogo', 'Init-App.ps1 admin' -Verb Runas -ErrorAction 'stop'
 ```
 - Then, we deploy/upgrade,
 ```powershell
@@ -41,4 +41,28 @@ If we have we can definitely add those package params under `$MSIArguments` so t
 Invoke-WebRequest https://raw.githubusercontent.com/dotnet/install-scripts/master/src/dotnet-install.ps1 -OutFile dotnet-install.ps1
 dotnet-install -Channel LTS -InstallDir D:\PFiles_x64\choco\dotnet -NoPath
 Remove-Item dotnet-install.ps1
+```
+
+
+## Win32-OpenSSH
+Set `$GITHUB_TOKEN` then apply,
+
+    Install\OpenSSH.ps1
+
+If we want to install in system32 we can utilize following code,
+
+```powersehll
+
+# Install in Sys32 like the system's openssh (windows capability)
+$destDir = 'D:\Soft\openssh'
+
+# Overwrite windows installed bins
+$openSshBins = (Get-ChildItem 'C:\WINDOWS\System32\OpenSSH\').Name
+Expand-Archive -Path "$destDir\OpenSSH-Win64.zip" -DestinationPath $destDir
+takeown.exe /a /r /f C:\Windows\System32\OpenSSH\
+icacls.exe 'C:\Windows\System32\OpenSSH' /grant 'BUILTIN\Administrators:(OI)(CI)F'
+icacls.exe 'C:\Windows\System32\OpenSSH' /grant 'BUILTIN\Administrators:F' /t
+Stop-Service ssh-agent
+$openSshBins | ForEach-Object { Copy-Item -Path "$destDir\OpenSSH-Win64\$_" -Destination C:\Windows\System32\OpenSSH\ }
+Start-Service ssh-agent
 ```
