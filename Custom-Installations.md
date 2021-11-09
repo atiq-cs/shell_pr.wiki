@@ -2,10 +2,10 @@ _Non chocolatey based installations are discussed here._
 
 ## Powershell
 instruction to deploy `powershell`
-- First, invoke legacy powershell since we are updating the core version
+- First, invoke legacy powershell since we are updating to a pwsh 6 or later version (elevation is not required),
 
 ```powershell
-Start-Process powershell -ArgumentList '-NoExit', '-NoLogo', 'Init-App.ps1 admin' -Verb Runas -ErrorAction 'stop'
+Start-Process powershell -ArgumentList '-NoExit', '-NoLogo', 'Init-App.ps1 admin' -ErrorAction 'Stop'
 ```
 - Then, we deploy/upgrade,
 ```powershell
