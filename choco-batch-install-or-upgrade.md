@@ -55,7 +55,7 @@ choco install microsoft-teams --confirm
 # fixed by Ginko, http://disq.us/p/24sbtr5 now it's 64 bit
 choco upgrade winmerge --install-args "'/DIR=D:\PFiles_x64\choco\winmerge'" --confirm
 choco upgrade winrar --install-args "'/DD:\PFiles_x64\choco\winrar'" --confirm
-choco upgrade filezilla --install-args "'/D=D:\PFiles_x86\choco\FZilla'" --confirm
+choco upgrade filezilla --install-args "'/D=D:\PFiles_x64\choco\FZilla'" --confirm
 choco upgrade pdftk --install-args "'/DIR=D:\PFiles_x86\choco\pdftk'" --confirm
 choco upgrade skype --install-args "'/DIR=D:\PFiles_x86\choco\Skype'" --confirm
 choco upgrade jdk10 -params 'installdir=D:\\PFiles_x64\\choco\\jdk10'
