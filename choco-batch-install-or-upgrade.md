@@ -54,6 +54,12 @@ choco install microsoft-teams --confirm
 
 # fixed by Ginko, http://disq.us/p/24sbtr5 now it's 64 bit
 choco upgrade winmerge --install-args "'/DIR=D:\PFiles_x64\choco\winmerge'" --confirm
+# after WinMerge Upgrade, run: first and second elevated, third one in regular terminal
+.\AppPathReg Remove WinMerge
+.\AppPathReg Remove WinMergeU
+# After this one Use Start-Process to invoke
+AppPathReg Update WinMerge D:\PFiles_x64\choco\winmerge\WinMergeU.exe
+
 choco upgrade winrar --install-args "'/DD:\PFiles_x64\choco\winrar'" --confirm
 choco upgrade filezilla --install-args "'/D=D:\PFiles_x64\choco\FZilla'" --confirm
 choco upgrade pdftk --install-args "'/DIR=D:\PFiles_x86\choco\pdftk'" --confirm
