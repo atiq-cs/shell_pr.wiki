@@ -39,8 +39,13 @@ If we have we can definitely add those package params under `$MSIArguments` so t
 [ref](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-install-script)
 ```powershell
 Invoke-WebRequest https://raw.githubusercontent.com/dotnet/install-scripts/master/src/dotnet-install.ps1 -OutFile dotnet-install.ps1
-dotnet-install -Channel LTS -InstallDir D:\PFiles_x64\choco\dotnet -NoPath
+dotnet-install -InstallDir $Env:DOTNET_ROOT -NoPath -Channel LTS
 Remove-Item dotnet-install.ps1
+```
+
+For, Release Candidate Versions please use, remember to get the full version from [msft.com - dotnet download page](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
+```powershell
+dotnet-install -InstallDir $Env:DOTNET_ROOT -NoPath -Channel Current -Version '7.0.100-rc.1.22431.12'
 ```
 
 
