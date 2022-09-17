@@ -47,6 +47,16 @@ For, Release Candidate Versions please use, remember to get the full version fro
 dotnet-install -InstallDir $Env:DOTNET_ROOT -NoPath -Channel Current -Version '7.0.100-rc.1.22431.12'
 ```
 
+Even though documentation says,
+```powershell
+.PARAMETER Version
+    Default: latest
+    Represents a build version on specific channel. Possible values:
+    - latest - the latest build on specific channel
+    - 3-part version in a format A.B.C - represents specific version of build
+          examples: 2.0.0-preview2-006120, 1.1.0
+```
+latest is GA; 3 part version i.e., 1.1.0 does not work for RC either!
 
 ## Win32-OpenSSH
 Set `$GITHUB_TOKEN` then apply,
