@@ -34,7 +34,6 @@ If we have we can definitely add those package params under `$MSIArguments` so t
 - Install-Powershell.ps1, [github readme](https://github.com/PowerShell/PowerShell/blob/v7.1.3/tools/install-powershell.ps1-README.md)
 
 
-
 **dotcore-sdk**
 [ref](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-install-script)
 ```powershell
