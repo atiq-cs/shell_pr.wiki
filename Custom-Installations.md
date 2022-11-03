@@ -44,7 +44,7 @@ Remove-Item dotnet-install.ps1
 
 For, Release Candidate Versions please use, remember to get the full version from [msft.com - dotnet download page](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
 ```powershell
-dotnet-install -InstallDir $Env:DOTNET_ROOT -NoPath -Channel Current -Version '7.0.100-rc.1.22431.12'
+dotnet-install -InstallDir $Env:DOTNET_ROOT -NoPath -Channel STS -Version 7.0.100-rc.2.22477.23
 ```
 
 Even though documentation says,
