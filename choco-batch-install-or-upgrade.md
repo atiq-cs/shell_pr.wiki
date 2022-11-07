@@ -43,6 +43,10 @@ choco upgrade git.install --params="'/NoAutoCrlf /WindowsTerminal /NoShellIntegr
  /NoGuiHereIntegration /SChannel /NoCredentialManager'" --installarguments`
  "'/DIR=D:\PFiles_x64\choco\git'" --confirm
 
+# sysinternals: contains both 32 bit and 64 bit binaries
+choco upgrade sysinternals --params "/InstallDir:D:\PFiles_x86\choco\SysInt" --confirm
+
+
 # golang
 choco install --install-arguments="INSTALLDIR=D:\PFiles_x64\choco\go" golang
 
