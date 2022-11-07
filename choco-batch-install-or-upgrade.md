@@ -74,7 +74,7 @@ choco upgrade nodejs.install --install-args "'INSTALLDIR=D:\PFiles_x64\choco\Nod
 
 # it does install to correct location
 choco upgrade putty.install --install-args "'INSTALLDIR=D:\PFiles_x64\choco\Putty'" --confirm
-# python more info on choco doc
+# python more info on choco doc, choco package still fails to create required Registry Entries, please refer to 'Chocolatey Cmd Cache' for fix
 choco upgrade python3 --install-args "'/quiet InstallAllUsers=0 PrependPath=0 TargetDir=D:\PFiles_x64\choco\python3'" --override-arguments --confirm
 # previous version tried
 choco install python3 --install-args "'/quiet InstallAllUsers=0 PrependPath=0 TargetDir=D:\PFiles_x64\choco\python3'" --params "/InstallDir:D:\PFiles_x64\choco\python3"
