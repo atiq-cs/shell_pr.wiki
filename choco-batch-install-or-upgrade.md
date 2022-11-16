@@ -16,7 +16,7 @@ StartX pwsh
 ```
 
 ```powershell
-choco install powershell-core --install-args "'INSTALLFOLDER=D:\PFiles_x64\choco\pwsh`
+choco install powershell-core --install-args "'INSTALLFOLDER=C:\PFiles_x64\choco\pwsh`
  ADD_FILE_CONTEXT_MENU_RUNPOWERSHELL=0 ADD_EXPLORER_CONTEXT_MENU_OPENPOWERSHELL=0 REGISTER_MANIFEST=1`
  ENABLE_PSREMOTING=0'"`
  --packageparameters '"/CleanUpPath"' --confirm
@@ -35,66 +35,66 @@ cmds in batch,
 # Most Frequent List
 # switched from vscode
 choco upgrade vscode-insiders --params "/NoDesktopIcon /NoQuicklaunchIcon /DontAddToPath`
- /NoContextMenuFiles /NoContextMenuFolders" --install-args "'/DIR=D:\PFiles_x64\choco\VSCode'"`
+ /NoContextMenuFiles /NoContextMenuFolders" --install-args "'/DIR=C:\PFiles_x64\choco\VSCode'"`
 --confirm
 AppPathReg Update Code "$PFilesX64Dir\VSCode\Code - Insiders.exe"
 
 choco upgrade git.install --params="'/NoAutoCrlf /WindowsTerminal /NoShellIntegration`
  /NoGuiHereIntegration /SChannel /NoCredentialManager'" --installarguments`
- "'/DIR=D:\PFiles_x64\choco\git'" --confirm
+ "'/DIR=C:\PFiles_x64\choco\git'" --confirm
 
 # sysinternals: contains both 32 bit and 64 bit binaries
-choco upgrade sysinternals --params "/InstallDir:D:\PFiles_x86\choco\SysInt" --confirm
+choco upgrade sysinternals --params "/InstallDir:C:\PFiles_x86\choco\SysInt" --confirm
 
 
 # golang
-choco install --install-arguments="INSTALLDIR=D:\PFiles_x64\choco\go" golang
+choco install --install-arguments="INSTALLDIR=C:\PFiles_x64\choco\go" golang
 
-choco upgrade keepass --install-args "'/DIR=D:\PFiles_x64\choco\keepass'" --confirm
-choco upgrade mediainfo-cli --install-args "'/D=D:\PFiles_x86\choco\MediaInfo'" --confirm
-choco upgrade mediainfo --install-args "'/D=D:\PFiles_x86\choco\MediaInfo'" --confirm
+choco upgrade keepass --install-args "'/DIR=C:\PFiles_x64\choco\keepass'" --confirm
+choco upgrade mediainfo-cli --install-args "'/D=C:\PFiles_x86\choco\MediaInfo'" --confirm
+choco upgrade mediainfo --install-args "'/D=C:\PFiles_x86\choco\MediaInfo'" --confirm
 # teams (exe created by the msi, no custom install dir arg works)
 choco install microsoft-teams --confirm
 
 # fixed by Ginko, http://disq.us/p/24sbtr5 now it's 64 bit
-choco upgrade winmerge --install-args "'/DIR=D:\PFiles_x64\choco\winmerge'" --confirm
+choco upgrade winmerge --install-args "'/DIR=C:\PFiles_x64\choco\winmerge'" --confirm
 # after WinMerge Upgrade, run: first and second elevated, third one in regular terminal
 .\AppPathReg Remove WinMerge
 .\AppPathReg Remove WinMergeU
 # After this one Use Start-Process to invoke
-AppPathReg Update WinMerge D:\PFiles_x64\choco\winmerge\WinMergeU.exe
+AppPathReg Update WinMerge C:\PFiles_x64\choco\winmerge\WinMergeU.exe
 
-choco upgrade winrar --install-args "'/DD:\PFiles_x64\choco\winrar'" --confirm
-choco upgrade filezilla --install-args "'/D=D:\PFiles_x64\choco\FZilla'" --confirm
-choco upgrade pdftk --install-args "'/DIR=D:\PFiles_x86\choco\pdftk'" --confirm
-choco upgrade skype --install-args "'/DIR=D:\PFiles_x86\choco\Skype'" --confirm
+choco upgrade winrar --install-args "'/DC:\PFiles_x64\choco\winrar'" --confirm
+choco upgrade filezilla --install-args "'/D=C:\PFiles_x64\choco\FZilla'" --confirm
+choco upgrade pdftk --install-args "'/DIR=C:\PFiles_x86\choco\pdftk'" --confirm
+choco upgrade skype --install-args "'/DIR=C:\PFiles_x86\choco\Skype'" --confirm
 choco upgrade jdk10 -params 'installdir=D:\\PFiles_x64\\choco\\jdk10'
-choco upgrade teamviewer --install-args "'/D=D:\PFiles_x86\choco\TeamViewer'" --confirm
-choco upgrade nodejs.install --install-args "'INSTALLDIR=D:\PFiles_x64\choco\Node'"
+choco upgrade teamviewer --install-args "'/D=C:\PFiles_x86\choco\TeamViewer'" --confirm
+choco upgrade nodejs.install --install-args "'INSTALLDIR=C:\PFiles_x64\choco\Node'"
 
 # it does install to correct location
-choco upgrade putty.install --install-args "'INSTALLDIR=D:\PFiles_x64\choco\Putty'" --confirm
+choco upgrade putty.install --install-args "'INSTALLDIR=C:\PFiles_x64\choco\Putty'" --confirm
 # python more info on choco doc, choco package still fails to create required Registry Entries, please refer to 'Chocolatey Cmd Cache' for fix
-choco upgrade python3 --install-args "'/quiet InstallAllUsers=0 PrependPath=0 TargetDir=D:\PFiles_x64\choco\python3'" --override-arguments --confirm
+choco upgrade python3 --install-args "'/quiet InstallAllUsers=0 PrependPath=0 TargetDir=C:\PFiles_x64\choco\python3'" --override-arguments --confirm
 # previous version tried
-choco install python3 --install-args "'/quiet InstallAllUsers=0 PrependPath=0 TargetDir=D:\PFiles_x64\choco\python3'" --params "/InstallDir:D:\PFiles_x64\choco\python3"
+choco install python3 --install-args "'/quiet InstallAllUsers=0 PrependPath=0 TargetDir=C:\PFiles_x64\choco\python3'" --params "/InstallDir:C:\PFiles_x64\choco\python3"
 
 # rest for which worked
-choco install adobereader --install-args "'INSTALLDIR=D:\PFiles_x86\choco\adobe'" --confirm
-choco install adobereader-update --install-args "'INSTALLDIR=D:\PFiles_x86\choco\adobe'" --confirm
+choco install adobereader --install-args "'INSTALLDIR=C:\PFiles_x86\choco\adobe'" --confirm
+choco install adobereader-update --install-args "'INSTALLDIR=C:\PFiles_x86\choco\adobe'" --confirm
 
 ## Markdown monster
-choco upgrade markdownmonster --install-args "'/DIR=D:\PFiles_x64\choco\mdmonster'" --confirm
+choco upgrade markdownmonster --install-args "'/DIR=C:\PFiles_x64\choco\mdmonster'" --confirm
 ## It installs but please be aware installer is not good, might as well be lagging on version,
-choco install mysql --install-args "'INSTALLDIR=D:\PFiles_x64\choco\MySQL' DATADIR=D:\PFiles_x64\choco\MySQL\Data"
+choco install mysql --install-args "'INSTALLDIR=C:\PFiles_x64\choco\MySQL' DATADIR=C:\PFiles_x64\choco\MySQL\Data"
 
 ## Putty
-choco install putty.install --install-args "'INSTALLDIR=D:\PFiles_x64\choco\Putty'" --confirm
-choco install pidgin  --install-args "'/D=D:\PFiles_x86\choco\pidgin'" --confirm
+choco install putty.install --install-args "'INSTALLDIR=C:\PFiles_x64\choco\Putty'" --confirm
+choco install pidgin  --install-args "'/D=C:\PFiles_x86\choco\pidgin'" --confirm
 
 # says it failed but it actually worked
 # caution!! data loss!!
-# choco upgrade notepadplusplus --install-args "'/D=D:\PFiles_x64\choco\npp'" --confirm --force
+# choco upgrade notepadplusplus --install-args "'/D=C:\PFiles_x64\choco\npp'" --confirm --force
   notepadplusplus.install has been installed.
   WARNING: Can't find notepadplusplus.install install location
    The install of notepadplusplus.install was successful.
@@ -111,5 +111,5 @@ choco uninstall AppName --confirm
 
 ### binary installations,
 
-    $ signal-desktop-beta-win-1.40.1-beta.1.exe /NoShortcut /NoAutoUpdate /D=D:\PFiles_x64\choco\signal
+    $ signal-desktop-beta-win-1.40.1-beta.1.exe /NoShortcut /NoAutoUpdate /D=C:\PFiles_x64\choco\signal
 
