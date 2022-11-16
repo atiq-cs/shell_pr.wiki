@@ -9,9 +9,9 @@ New-Shell -Type Powershell
 ```
 - Then, we deploy/upgrade,
 ```powershell
-Invoke-WebRequest https://raw.githubusercontent.com/PowerShell/PowerShell/master/tools/install-powershell.ps1 -OutFile Install-Powershell.ps1
-.\Install-Powershell -Destination D:\PFiles_x64\choco\pwsh
-Remove-Item Install-Powershell.ps1
+Invoke-WebRequest https://raw.githubusercontent.com/PowerShell/PowerShell/master/tools/install-powershell.ps1 -OutFile Install-Pwsh.ps1
+.\Install-Pwsh -Destination D:\PFiles_x64\choco\pwsh
+Remove-Item Install-Pwsh.ps1
 ```
 
 `UseMSI` does not support custom destination,
