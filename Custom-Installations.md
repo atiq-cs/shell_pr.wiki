@@ -35,6 +35,15 @@ If we have we can definitely add those package params under `$MSIArguments` so t
 
 
 **dotcore-sdk**
+\*\* Doesn't require admin privilege
+
+For First Time Install only,
+
+```powershell
+$Env:DOTNET_ROOT = $PFilesX64Dir + '\dotnet'
+```
+
+
 [ref](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-install-script)
 ```powershell
 Invoke-WebRequest https://raw.githubusercontent.com/dotnet/install-scripts/master/src/dotnet-install.ps1 -OutFile dotnet-install.ps1
@@ -45,6 +54,12 @@ Remove-Item dotnet-install.ps1
 For, Release Candidate Versions please use, remember to get the full version from [msft.com - dotnet download page](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
 ```powershell
 dotnet-install -InstallDir $Env:DOTNET_ROOT -NoPath -Channel STS -Version 7.0.100-rc.2.22477.23
+```
+
+For, Standard/GA versions, just use regular version string, example,
+
+```powershell
+dotnet-install -InstallDir $Env:DOTNET_ROOT -NoPath -Channel STS -Version 7.0.100
 ```
 
 Even though documentation says,
