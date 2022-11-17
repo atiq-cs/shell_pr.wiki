@@ -58,11 +58,7 @@ choco install microsoft-teams --confirm
 
 # fixed by Ginko, http://disq.us/p/24sbtr5 now it's 64 bit
 choco upgrade winmerge --install-args "'/DIR=C:\PFiles_x64\choco\winmerge'" --confirm
-# after WinMerge Upgrade, run: first and second elevated, third one in regular terminal
-.\AppPathReg Remove WinMerge
-.\AppPathReg Remove WinMergeU
-# After this one Use Start-Process to invoke
-AppPathReg Update WinMerge C:\PFiles_x64\choco\winmerge\WinMergeU.exe
+# check https://github.com/atiq-cs/PwshScripts/wiki/App-Path-Registry-Database for registry update this app
 
 choco upgrade winrar --install-args "'/DC:\PFiles_x64\choco\winrar'" --confirm
 choco upgrade filezilla --install-args "'/D=C:\PFiles_x64\choco\FZilla'" --confirm
