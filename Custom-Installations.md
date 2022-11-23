@@ -10,13 +10,13 @@ New-Shell -Type Powershell
 - Then, we deploy/upgrade,
 ```powershell
 Invoke-WebRequest https://raw.githubusercontent.com/PowerShell/PowerShell/master/tools/install-powershell.ps1 -OutFile Install-Pwsh.ps1
-.\Install-Pwsh -Destination D:\PFiles_x64\choco\pwsh
+.\Install-Pwsh -Destination C:\PFiles_x64\choco\pwsh
 Remove-Item Install-Pwsh.ps1
 ```
 
 `UseMSI` does not support custom destination,
 
-    .\Install-Powershell -UseMSI -Destination D:\PFiles_x64\choco\pwsh
+    .\Install-Powershell -UseMSI -Destination C:\PFiles_x64\choco\pwsh
 
 throws error: `Parameter set cannot be resolved using the specified named parameters`
 
@@ -47,8 +47,16 @@ $Env:DOTNET_ROOT = $PFilesX64Dir + '\dotnet'
 [ref](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-install-script)
 ```powershell
 Invoke-WebRequest https://raw.githubusercontent.com/dotnet/install-scripts/master/src/dotnet-install.ps1 -OutFile dotnet-install.ps1
-dotnet-install -InstallDir $Env:DOTNET_ROOT -NoPath -Channel LTS
+dotnet-install -InstallDir $Env:DOTNET_ROOT -NoPath -Channel STS -Version 7.0.100
 Remove-Item dotnet-install.ps1
+```
+
+For, Standard/GA versions, just use regular version string as showed above.
+
+For LTS versions i.e., .Net 6 at the moment, please utilize,
+
+```powershell
+dotnet-install -InstallDir $Env:DOTNET_ROOT -NoPath -Channel LTS
 ```
 
 For, Release Candidate Versions please use, remember to get the full version from [msft.com - dotnet download page](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
@@ -56,11 +64,6 @@ For, Release Candidate Versions please use, remember to get the full version fro
 dotnet-install -InstallDir $Env:DOTNET_ROOT -NoPath -Channel STS -Version 7.0.100-rc.2.22477.23
 ```
 
-For, Standard/GA versions, just use regular version string, example,
-
-```powershell
-dotnet-install -InstallDir $Env:DOTNET_ROOT -NoPath -Channel STS -Version 7.0.100
-```
 
 Even though documentation says,
 ```powershell
