@@ -40,8 +40,8 @@ choco upgrade vscode-insiders --params "/NoDesktopIcon /NoQuicklaunchIcon /DontA
 AppPathReg Update Code "$PFilesX64Dir\VSCode\Code - Insiders.exe"
 
 choco upgrade git.install --params="'/NoAutoCrlf /WindowsTerminal /NoShellIntegration`
- /NoGuiHereIntegration /SChannel /NoCredentialManager'" --installarguments`
- "'/DIR=C:\PFiles_x64\choco\git'" --confirm
+ /NoGuiHereIntegration /SChannel /NoCredentialManager'" --installarguments `
+  "'/DIR=C:\PFiles_x64\choco\git'" --confirm
 
 # sysinternals: contains both 32 bit and 64 bit binaries
 choco upgrade sysinternals --params "/InstallDir:C:\PFiles_x86\choco\SysInt" --confirm
