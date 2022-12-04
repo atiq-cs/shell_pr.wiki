@@ -81,6 +81,8 @@ Set `$GITHUB_TOKEN` then apply,
 
     Install\OpenSSH.ps1
 
+\*\* **For Reference, not for use**
+
 If we want to install in system32 we can utilize following code,
 
 ```powersehll
