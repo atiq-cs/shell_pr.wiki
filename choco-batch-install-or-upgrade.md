@@ -57,6 +57,7 @@ choco upgrade mediainfo --install-args "'/D=C:\PFiles_x86\choco\MediaInfo'" --co
 choco install microsoft-teams --confirm
 
 # fixed by Ginko, http://disq.us/p/24sbtr5 now it's 64 bit
+# Open Source on github; regularly updated, supersedes DiffMerge
 choco upgrade winmerge --install-args "'/DIR=C:\PFiles_x64\choco\winmerge'" --confirm
 # check https://github.com/atiq-cs/PwshScripts/wiki/App-Path-Registry-Database for registry update this app
 
