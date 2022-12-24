@@ -51,6 +51,7 @@ choco upgrade sysinternals --params "/InstallDir:C:\PFiles_x86\choco\SysInt" --c
 choco install --install-arguments="INSTALLDIR=C:\PFiles_x64\choco\go" golang
 
 choco upgrade keepass --install-args "'/DIR=C:\PFiles_x64\choco\keepass'" --confirm
+# still 32 bit, check dropbox paper
 choco upgrade mediainfo-cli --install-args "'/D=C:\PFiles_x86\choco\MediaInfo'" --confirm
 choco upgrade mediainfo --install-args "'/D=C:\PFiles_x86\choco\MediaInfo'" --confirm
 # teams (exe created by the msi, no custom install dir arg works)
