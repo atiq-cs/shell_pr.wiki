@@ -111,3 +111,9 @@ choco uninstall AppName --confirm
 
     $ signal-desktop-beta-win-1.40.1-beta.1.exe /NoShortcut /NoAutoUpdate /D=C:\PFiles_x64\choco\signal
 
+
+
+### Deprecated Installs
+// TODO: Test
+
+    choco install viber --install-args "'/DIR=D:\PFiles_x86\choco\Viber'" --confirm
