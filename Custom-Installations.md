@@ -47,9 +47,16 @@ $Env:DOTNET_ROOT = $PFilesX64Dir + '\dotnet'
 [ref](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-install-script)
 ```powershell
 Invoke-WebRequest https://raw.githubusercontent.com/dotnet/install-scripts/master/src/dotnet-install.ps1 -OutFile dotnet-install.ps1
-dotnet-install -InstallDir $Env:DOTNET_ROOT -NoPath -Channel STS -Version 7.0.100
+dotnet-install -InstallDir $Env:DOTNET_ROOT -NoPath -Channel STS
 Remove-Item dotnet-install.ps1
 ```
+
+Specific latest release,
+
+```powershell
+dotnet-install -InstallDir $Env:DOTNET_ROOT -NoPath -Channel STS -Version 7.0.100
+```
+
 
 For, Standard/GA versions, just use regular version string as showed above.
 
