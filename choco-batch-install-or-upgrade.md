@@ -33,11 +33,17 @@ cmds in batch,
 # check non-choco custom install
 
 # Most Frequent List
-# switched from vscode
-choco upgrade vscode-insiders --params "/NoDesktopIcon /NoQuicklaunchIcon /DontAddToPath`
+# VS Code Stable
+choco upgrade vscode --params "/NoDesktopIcon /NoQuicklaunchIcon /DontAddToPath`
  /NoContextMenuFiles /NoContextMenuFolders" --install-args "'/DIR=C:\PFiles_x64\choco\VSCode'"`
 --confirm
-AppPathReg Update Code "$PFilesX64Dir\VSCode\Code - Insiders.exe"
+AppPathReg Update Code "$PFilesX64Dir\VSCode\Code.exe"
+
+# VS Code Insiders, for ref
+# choco upgrade vscode-insiders --params "/NoDesktopIcon /NoQuicklaunchIcon /DontAddToPath`
+ /NoContextMenuFiles /NoContextMenuFolders" --install-args "'/DIR=C:\PFiles_x64\choco\VSCode'"`
+--confirm
+# AppPathReg Update Code "$PFilesX64Dir\VSCode\Code - Insiders.exe"
 
 choco upgrade git.install --params="'/NoAutoCrlf /WindowsTerminal /NoShellIntegration`
  /NoGuiHereIntegration /SChannel /NoCredentialManager'" --installarguments `
