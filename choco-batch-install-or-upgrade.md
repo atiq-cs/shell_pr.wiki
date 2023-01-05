@@ -68,6 +68,7 @@ choco install microsoft-teams --confirm
 choco upgrade winmerge --install-args "'/DIR=C:\PFiles_x64\choco\winmerge'" --confirm
 # check https://github.com/atiq-cs/PwshScripts/wiki/App-Path-Registry-Database for registry update this app
 
+choco upgrade 7zip --install-args "'/S /D=C:\PFiles_x64\choco\7z'" --confirm
 choco upgrade winrar --install-args "'/DC:\PFiles_x64\choco\winrar'" --confirm
 choco upgrade filezilla --install-args "'/D=C:\PFiles_x64\choco\FZilla'" --confirm
 choco upgrade pdftk --install-args "'/DIR=C:\PFiles_x86\choco\pdftk'" --confirm
