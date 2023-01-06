@@ -69,13 +69,18 @@ choco upgrade winmerge --install-args "'/DIR=C:\PFiles_x64\choco\winmerge'" --co
 # check https://github.com/atiq-cs/PwshScripts/wiki/App-Path-Registry-Database for registry update this app
 
 choco upgrade 7zip --install-args "'/S /D=C:\PFiles_x64\choco\7z'" --confirm
-choco upgrade winrar --install-args "'/DC:\PFiles_x64\choco\winrar'" --confirm
 choco upgrade filezilla --install-args "'/D=C:\PFiles_x64\choco\FZilla'" --confirm
 choco upgrade pdftk --install-args "'/DIR=C:\PFiles_x86\choco\pdftk'" --confirm
 choco upgrade skype --install-args "'/DIR=C:\PFiles_x86\choco\Skype'" --confirm
 choco upgrade jdk10 -params 'installdir=D:\\PFiles_x64\\choco\\jdk10'
 choco upgrade teamviewer --install-args "'/D=C:\PFiles_x86\choco\TeamViewer'" --confirm
 choco upgrade nodejs.install --install-args "'INSTALLDIR=C:\PFiles_x64\choco\Node'"
+
+# Legacy Tools
+# SVN
+choco install sliksvn --package-parameters="/InstallDir=C:\PFiles_x64\choco\silk" --confirm
+# deprecated by 7zip
+choco upgrade winrar --install-args "'/DC:\PFiles_x64\choco\winrar'" --confirm
 
 # it does install to correct location
 choco upgrade putty.install --install-args "'INSTALLDIR=C:\PFiles_x64\choco\Putty'" --confirm
