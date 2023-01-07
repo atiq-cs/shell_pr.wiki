@@ -77,7 +77,7 @@ choco upgrade teamviewer --install-args "'/D=C:\PFiles_x86\choco\TeamViewer'" --
 choco upgrade nodejs.install --install-args "'INSTALLDIR=C:\PFiles_x64\choco\Node'"
 
 # Legacy Tools
-# SVN
+# SVN, ref: https://community.chocolatey.org/packages/sliksvn
 choco install sliksvn --package-parameters="/InstallDir=C:\PFiles_x64\choco\silk" --confirm
 # deprecated by 7zip
 choco upgrade winrar --install-args "'/DC:\PFiles_x64\choco\winrar'" --confirm
