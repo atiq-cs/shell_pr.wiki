@@ -46,7 +46,7 @@ $Env:DOTNET_ROOT = $PFilesX64Dir + '\dotnet'
 
 [ref](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-install-script)
 ```powershell
-Invoke-WebRequest https://raw.githubusercontent.com/dotnet/install-scripts/master/src/dotnet-install.ps1 -OutFile dotnet-install.ps1
+Invoke-WebRequest https://raw.githubusercontent.com/dotnet/install-scripts/main/src/dotnet-install.ps1 -OutFile dotnet-install.ps1
 dotnet-install -InstallDir $Env:DOTNET_ROOT -NoPath -Channel STS
 Remove-Item dotnet-install.ps1
 ```
