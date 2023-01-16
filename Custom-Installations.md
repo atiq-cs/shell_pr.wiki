@@ -9,6 +9,7 @@ New-Shell -Type Powershell
 ```
 - Then, we deploy/upgrade,
 ```powershell
+# git default branch not updated on upstream yet!
 Invoke-WebRequest https://raw.githubusercontent.com/PowerShell/PowerShell/master/tools/install-powershell.ps1 -OutFile Install-Pwsh.ps1
 .\Install-Pwsh -Destination C:\PFiles_x64\choco\pwsh
 Remove-Item Install-Pwsh.ps1
@@ -44,7 +45,7 @@ $Env:DOTNET_ROOT = $PFilesX64Dir + '\dotnet'
 ```
 
 
-[ref](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-install-script)
+[ref](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-install-script) and on [github repo - dotnet/install-scripts](https://github.com/dotnet/install-scripts)
 ```powershell
 Invoke-WebRequest https://raw.githubusercontent.com/dotnet/install-scripts/main/src/dotnet-install.ps1 -OutFile dotnet-install.ps1
 dotnet-install -InstallDir $Env:DOTNET_ROOT -NoPath -Channel STS
