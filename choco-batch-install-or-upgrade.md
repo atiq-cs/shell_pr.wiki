@@ -74,7 +74,7 @@ choco upgrade pdftk --install-args "'/DIR=C:\PFiles_x86\choco\pdftk'" --confirm
 choco upgrade skype --install-args "'/DIR=C:\PFiles_x86\choco\Skype'" --confirm
 choco upgrade jdk10 -params 'installdir=D:\\PFiles_x64\\choco\\jdk10'
 choco upgrade teamviewer --install-args "'/D=C:\PFiles_x86\choco\TeamViewer'" --confirm
-choco upgrade nodejs.install --install-args "'INSTALLDIR=C:\PFiles_x64\choco\Node'"
+choco upgrade nodejs.install --install-args "'INSTALLDIR=C:\PFiles_x64\choco\Node'" --confirm
 
 # Legacy Tools
 # SVN, ref: https://community.chocolatey.org/packages/sliksvn
