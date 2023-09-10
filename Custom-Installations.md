@@ -1,12 +1,26 @@
 _Non chocolatey based installations are discussed here._
 
 ## Powershell
-instruction to deploy `powershell`
-- First, invoke legacy powershell since we are updating to a pwsh 6 or later version (elevation is not required),
+*Instruction to deploy `powershell`*,
 
 ```powershell
 New-Shell -Type Powershell
 ```
+
+
+- First, closed all existing pwsh instances
+- Then, invoke legacy powershell since we are updating to a pwsh 6 or later version (elevation is not required),
+
+Not closing pwsh instances results
+```plain
+Move-Item : Access to the path 'C:\PFiles_x64\choco\pwsh' is denied.
+At D:\Code\shell\Install-Pwsh.ps1:136 char:13
++             Move-Item "$Destination" "$Destination.old"
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\PFiles_x64\choco\pwsh:DirectoryInfo) [Move-Item], IOException
+    + FullyQualifiedErrorId : MoveDirectoryItemIOError,Microsoft.PowerShell.Commands.MoveItemCommand
+```
+
 - Then, we deploy/upgrade,
 ```powershell
 # git default branch not updated on upstream yet!
