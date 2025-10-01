@@ -33,11 +33,11 @@ cmds in batch,
 # check non-choco custom install
 
 # Most Frequent List
-# VS Code Stable
-choco upgrade vscode --params "/NoDesktopIcon /NoQuicklaunchIcon /DontAddToPath`
- /NoContextMenuFiles /NoContextMenuFolders" --install-args "'/DIR=C:\PFiles_x64\choco\VSCode'"`
+# VS Codium Stable
+choco upgrade vscodium --params "/NoDesktopIcon /NoQuicklaunchIcon /DontAddToPath`
+ /NoContextMenuFiles /NoContextMenuFolders" --install-args "'/DIR=C:\PFiles_x64\choco\Codium'"`
 --confirm
-AppPathReg Update Code "$PFilesX64Dir\VSCode\Code.exe"
+AppPathReg Update Codium "$PFilesX64Dir\Codium\VSCodium.exe"
 
 # VS Code Insiders, for ref
 # choco upgrade vscode-insiders --params "/NoDesktopIcon /NoQuicklaunchIcon /DontAddToPath`
