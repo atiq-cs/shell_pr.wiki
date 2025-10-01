@@ -34,7 +34,7 @@ cmds in batch,
 
 # Most Frequent List
 # VS Codium Stable
-choco upgrade vscodium --params "/NoDesktopIcon /NoQuicklaunchIcon /DontAddToPath`
+choco upgrade vscodium.install --params "/NoDesktopIcon /NoQuicklaunchIcon /DontAddToPath`
  /NoContextMenuFiles /NoContextMenuFolders" --install-args "'/DIR=C:\PFiles_x64\choco\Codium'"`
 --confirm
 AppPathReg Update Codium "$PFilesX64Dir\Codium\VSCodium.exe"
